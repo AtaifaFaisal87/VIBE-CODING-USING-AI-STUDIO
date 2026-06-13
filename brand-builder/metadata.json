@@ -1,0 +1,6 @@
+{
+  "name": "Brand Builder",
+  "description": "Imagine your product across different mediums like billboards, newspapers, and social posts with consistent branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
